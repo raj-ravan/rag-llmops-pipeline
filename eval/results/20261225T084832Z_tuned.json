@@ -1,0 +1,154 @@
+{
+  "run_id": "20261225T084832Z_tuned",
+  "label": "tuned",
+  "timestamp": "2026-12-25T08:48:32.025978+00:00",
+  "mode": "offline",
+  "num_questions": 12,
+  "num_chunks": 11,
+  "config": {
+    "chunk_size": 400,
+    "chunk_overlap": 60,
+    "dense_k": 8,
+    "bm25_k": 8,
+    "rrf_k": 60,
+    "dense_weight": 1.0,
+    "bm25_weight": 1.0,
+    "rerank_top_n": 3,
+    "min_rerank_score": 0.0,
+    "reranker": "lexical",
+    "llm_model": "gpt-4o-mini"
+  },
+  "scores": {
+    "retrieval_context_precision": 0.5833,
+    "retrieval_context_recall": 1.0,
+    "p95_latency_ms": 7.36,
+    "total_cost_usd": 0.000638,
+    "fallback_rate": 0.0
+  },
+  "details": [
+    {
+      "question": "Can the elements of a tuple be changed after creation?",
+      "answer": "Once a tuple is created its elements cannot be changed, which makes tuples hashable when they contain only hashable items.",
+      "context_ids": [
+        "python_basics#0",
+        "llmops#1",
+        "python_basics#1"
+      ],
+      "latency_ms": 14.97,
+      "fallback_reason": null
+    },
+    {
+      "question": "What does the GIL do in CPython?",
+      "answer": "The global interpreter lock, or GIL, allows only one thread to execute Python bytecode at a time in CPython.",
+      "context_ids": [
+        "python_basics#1"
+      ],
+      "latency_ms": 6.88,
+      "fallback_reason": null
+    },
+    {
+      "question": "Which approach should CPU-bound Python work use?",
+      "answer": "CPU-bound work should use multiprocessing, while I/O-bound work can use threads or asyncio.",
+      "context_ids": [
+        "python_basics#1",
+        "python_basics#0",
+        "llmops#0"
+      ],
+      "latency_ms": 6.37,
+      "fallback_reason": null
+    },
+    {
+      "question": "What status code does FastAPI return for invalid request input?",
+      "answer": "Request bodies are validated by Pydantic models, and invalid input returns a 422 status code.",
+      "context_ids": [
+        "fastapi_notes#0",
+        "fastapi_notes#1",
+        "llmops#0"
+      ],
+      "latency_ms": 5.79,
+      "fallback_reason": null
+    },
+    {
+      "question": "Where does FastAPI serve automatic OpenAPI docs?",
+      "answer": "It generates OpenAPI documentation automatically at the /docs path.",
+      "context_ids": [
+        "fastapi_notes#0",
+        "fastapi_notes#1"
+      ],
+      "latency_ms": 5.99,
+      "fallback_reason": null
+    },
+    {
+      "question": "How do you run a FastAPI app in development?",
+      "answer": "Run a FastAPI app in development with uvicorn main:app --reload.",
+      "context_ids": [
+        "fastapi_notes#1",
+        "fastapi_notes#0",
+        "docker_basics#0"
+      ],
+      "latency_ms": 6.05,
+      "fallback_reason": null
+    },
+    {
+      "question": "How does reciprocal rank fusion merge ranked lists?",
+      "answer": "Reciprocal rank fusion merges the two ranked lists by summing 1 divided by (k + rank) for each list.",
+      "context_ids": [
+        "rag_concepts#1",
+        "rag_concepts#2",
+        "python_basics#0"
+      ],
+      "latency_ms": 6.45,
+      "fallback_reason": null
+    },
+    {
+      "question": "What is the trade-off of adding a reranker?",
+      "answer": "A reranker rescores the retrieved candidates with a cross-encoder that reads the query and passage together.",
+      "context_ids": [
+        "rag_concepts#2"
+      ],
+      "latency_ms": 6.64,
+      "fallback_reason": null
+    },
+    {
+      "question": "Which metrics does RAGAS measure?",
+      "answer": "RAGAS measures RAG quality with faithfulness, answer relevancy, context precision and context recall.",
+      "context_ids": [
+        "rag_concepts#2"
+      ],
+      "latency_ms": 6.7,
+      "fallback_reason": null
+    },
+    {
+      "question": "What does P95 latency mean?",
+      "answer": "The P95 latency is the value below which 95 percent of requests complete, and it exposes slow tail requests that an average hides.",
+      "context_ids": [
+        "llmops#0",
+        "rag_concepts#2"
+      ],
+      "latency_ms": 7.03,
+      "fallback_reason": null
+    },
+    {
+      "question": "What should happen when the model times out?",
+      "answer": "Graceful degradation means returning a safe fallback answer when the model times out or when retrieval returns nothing, instead of raising an error to the user.",
+      "context_ids": [
+        "llmops#1",
+        "llmops#0",
+        "python_basics#1"
+      ],
+      "latency_ms": 7.36,
+      "fallback_reason": null
+    },
+    {
+      "question": "How should secrets be passed to a Docker container?",
+      "answer": "Docker Compose defines multi-container applications in a docker-compose.yml file.",
+      "context_ids": [
+        "docker_basics#0",
+        "docker_basics#1",
+        "python_basics#1"
+      ],
+      "latency_ms": 6.65,
+      "fallback_reason": null
+    }
+  ]
+}

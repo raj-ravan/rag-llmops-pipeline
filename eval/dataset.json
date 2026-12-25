@@ -1,0 +1,14 @@
+[
+  {"question": "Can the elements of a tuple be changed after creation?", "reference": "No. Tuples are immutable, so their elements cannot be changed once created.", "evidence": "elements cannot be changed"},
+  {"question": "What does the GIL do in CPython?", "reference": "The GIL allows only one thread to execute Python bytecode at a time.", "evidence": "only one thread to execute Python bytecode"},
+  {"question": "Which approach should CPU-bound Python work use?", "reference": "CPU-bound work should use multiprocessing.", "evidence": "CPU-bound work should use multiprocessing"},
+  {"question": "What status code does FastAPI return for invalid request input?", "reference": "It returns a 422 status code.", "evidence": "returns a 422 status code"},
+  {"question": "Where does FastAPI serve automatic OpenAPI docs?", "reference": "At the /docs path.", "evidence": "automatically at the /docs path"},
+  {"question": "How do you run a FastAPI app in development?", "reference": "Run uvicorn main:app --reload.", "evidence": "uvicorn main:app --reload"},
+  {"question": "How does reciprocal rank fusion merge ranked lists?", "reference": "It sums 1 divided by (k + rank) for each list.", "evidence": "summing 1 divided by (k + rank)"},
+  {"question": "What is the trade-off of adding a reranker?", "reference": "Reranking raises precision at the cost of extra latency.", "evidence": "raises precision at the cost of extra latency"},
+  {"question": "Which metrics does RAGAS measure?", "reference": "Faithfulness, answer relevancy, context precision and context recall.", "evidence": "faithfulness, answer relevancy, context precision and context recall"},
+  {"question": "What does P95 latency mean?", "reference": "The value below which 95 percent of requests complete.", "evidence": "below which 95 percent of requests complete"},
+  {"question": "What should happen when the model times out?", "reference": "Return a safe fallback answer instead of raising an error to the user.", "evidence": "safe fallback answer"},
+  {"question": "How should secrets be passed to a Docker container?", "reference": "Through environment variables at runtime, not baked into the image.", "evidence": "through environment variables"}
+]
